@@ -29,6 +29,12 @@
       background: #050A0F;
       color: #F1FBF7;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+    /* Mencegah iOS Safari melakukan auto-zoom saat mengetuk kolom TextField */
+    input, textarea, select, [contenteditable="true"] {
+      font-size: 16px !important;
     }
   </style>
 </head>
