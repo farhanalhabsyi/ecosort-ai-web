@@ -1,0 +1,6 @@
+{
+  "name": "ecosort-ai-vercel",
+  "private": true,
+  "type": "module",
+  "description": "EcoSort AI Flutter Web + Secure Gemini API Serverless Proxy for Vercel"
+}
